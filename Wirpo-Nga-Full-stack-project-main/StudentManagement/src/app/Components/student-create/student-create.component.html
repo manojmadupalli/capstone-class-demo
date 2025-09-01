@@ -1,0 +1,18 @@
+<!-- Without ngModel -->
+<form (submit)="createStudent()">
+  <div>
+    <label for="id">ID:</label>
+    <input type="number" id="id" [(ngModel)]="student.Id" name="id" required />
+  </div>
+  <div>
+    <label for="name">Name:</label>
+    <input type="text" id="name" [(ngModel)]="student.Name" name="name" required />
+  </div>
+  <div>
+    <label for="email">Email:</label>
+    <input type="email" id="email" [(ngModel)]="student.Email" name="email" required />
+  </div>
+  <button type="submit">Create Student</button>
+</form>
+
+
